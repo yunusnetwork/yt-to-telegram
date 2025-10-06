@@ -55,10 +55,13 @@ def download_mp3(video_id):
             info = ydl.extract_info(url, download=False)
     except Exception as e:
         print(f"⚠️ Skipping {video_id}: {e}")
-        return None  # ← Important: return None to signal failure
+        return None
 
     title = sanitize_filename(info['title'], restricted=True)
     filename = f"{title}.mp3"
+
+    # ✅ Correct usage of full path
+    cookies_path = os.path.join(os.path.dirname(__file__), "cookies.txt")
 
     ydl_opts = {
         'format': 'bestaudio/best',
@@ -67,10 +70,9 @@ def download_mp3(video_id):
             'key': 'FFmpegExtractAudio',
             'preferredcodec': 'mp3',
         }],
-        'cookiefile': 'cookies.txt',  # ← ADD THIS LINE
+        'cookiefile': cookies_path,  # ✅ use the full path
         'quiet': True
     }
-
 
     try:
         with YoutubeDL(ydl_opts) as ydl:
