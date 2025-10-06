@@ -66,10 +66,10 @@ def download_mp3(video_id):
         'postprocessors': [{
             'key': 'FFmpegExtractAudio',
             'preferredcodec': 'mp3',
-    }],
-    'cookiefile': 'cookies.txt',  # ← ADD THIS LINE
-    'quiet': True
-}
+        }],
+        'cookiefile': 'cookies.txt',  # ← ADD THIS LINE
+        'quiet': True
+    }
 
 
     try:
