@@ -66,10 +66,11 @@ def download_mp3(video_id):
         'postprocessors': [{
             'key': 'FFmpegExtractAudio',
             'preferredcodec': 'mp3',
-        }],
-        'quiet': True,
-        'cookiefile': 'cookies.txt'
-    }
+    }],
+    'cookiefile': 'cookies.txt',  # ← ADD THIS LINE
+    'quiet': True
+}
+
 
     try:
         with YoutubeDL(ydl_opts) as ydl:
