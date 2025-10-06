@@ -1,5 +1,6 @@
 import os
 import requests
+from keep_alive import keep_alive
 from yt_dlp import YoutubeDL
 from yt_dlp.utils import sanitize_filename
 
@@ -119,4 +120,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    keep_alive() 
+    main()       
