@@ -68,6 +68,7 @@ def download_mp3(video_id):
             'preferredcodec': 'mp3',
         }],
         'quiet': True
+        'cookiefile': 'cookies.txt'
     }
 
     try:
