@@ -67,7 +67,7 @@ def download_mp3(video_id):
             'key': 'FFmpegExtractAudio',
             'preferredcodec': 'mp3',
         }],
-        'quiet': True
+        'quiet': True,
         'cookiefile': 'cookies.txt'
     }
 
