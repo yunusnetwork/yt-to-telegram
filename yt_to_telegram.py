@@ -125,6 +125,6 @@ if __name__ == "__main__":
     keep_alive()
     while True:
         main()
-        print("✅ Finished checking playlist, waiting 5 minutes...")
-        time.sleep(300)  # wait 300 seconds (5 minutes) before checking again
+        print("✅ Finished checking playlist, waiting 10 seconds...")
+        time.sleep(10)  # wait 300 seconds (5 minutes) before checking again
        
